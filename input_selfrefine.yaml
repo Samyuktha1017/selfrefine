@@ -1,0 +1,17 @@
+LegacyStructure:
+  name: "refund_handler"
+  description: "route refund escalation"
+  priority: 0.5
+  steps:
+    - "check eligibility"
+    - "validate ID"
+    - "notify customer"
+
+ErrorGradient:
+  description: 0.0
+  priority: 0.4
+  steps: 0.1
+
+AgentFeedback:
+  description: "escalate refund request"
+  priority: 0.8
